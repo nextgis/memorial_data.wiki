@@ -1,0 +1,26 @@
+Скачать диск Мемориала ["Жертвы политического террора в СССР" осень 2007 г.](http://rutracker.org/forum/viewtopic.php?t=1185307)
+
+Установить
+
+Скачать [MySQL Community Server 5.6.19](http://dev.mysql.com/get/Downloads/MySQLInstaller/mysql-installer-web-community-5.6.19.0.msi)
+
+- Не выключайте 'Enable TCP/IP Networking'
+- Create MySQL User with DB Admin rights
+
+Перейти в папку: C:\ProgramData\MySQL\MySQL Server 5.6\data\
+
+Создать подпапку: memo-persons
+
+Положить туда файлы из папки persons из папки куда был установлен диск: db.opt, persons.frm, persons.MYD, persons.MYI
+
+Перезапустить сервер
+
+Нажать обновить в группе SCHEMAS
+
+![](http://m-d.me/img/ss/20140629-g45-38kb.jpg)
+
+Повторить для books
+
+Создать подпапку: memo-books
+
+Положить туда файлы из папки books из папки куда был установлен диск: *.frm, *.MYD, *.MYI
