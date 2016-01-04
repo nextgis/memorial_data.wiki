@@ -1,6 +1,10 @@
 
 
-1. Analyze the mosmemo.ru data to find out why so many data points were not able to be geocoded.
+1. Compare two mos.memo.ru datasets:
+  *  https://github.com/nextgis/memorial_data/blob/master/data/mos.memo.ru/addresses.csv
+  *  https://github.com/nextgis/memorial_data/blob/master/data/mos.memo.ru/skugarevsky/addresses.csv
+
+Find out why number of records is different. 
 
 2. Meet with a representative form Memorial to review the analysis, coordinate project goals, and explain the next steps.   
 
