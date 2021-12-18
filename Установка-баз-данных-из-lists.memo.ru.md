@@ -8,7 +8,9 @@
 
 Ссылка на web.archive (2015): http://web.archive.org/web/20151010165136/http://rutracker.org/forum/viewtopic.php?t=1185307
 
-Альтернативное место
+Альтернативное место для скачивания диска
+
+Без торрентов (облако mail.ru)
 
 http://wiki.svrt.ru/%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_-_%D0%B1%D0%B0%D0%B7%D0%B0_%D1%80%D0%B5%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%B8%D0%B9
 
